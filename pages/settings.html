@@ -1,0 +1,96 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Settings</title>
+  <link rel="stylesheet" href="../popup.css">
+  <link rel="stylesheet" href="pages.css">
+</head>
+<body>
+  <div class="page-shell">
+    <aside class="page-sidebar"></aside>
+    <main class="page-content">
+      <header class="page-topbar">
+        <div>
+          <p class="eyebrow">PREFERENCES</p>
+          <h1>Settings</h1>
+          <p class="page-subtitle">Personalise your reminder and appearance preferences.</p>
+        </div>
+      </header>
+
+      <div class="settings-layout">
+        <section class="card settings-section">
+          <div class="settings-section-header"><h2>Appearance</h2></div>
+          <div class="theme-options" aria-label="Theme preference">
+            <button class="theme-option" type="button" data-theme-choice="dark">Dark</button>
+            <button class="theme-option" type="button" data-theme-choice="light">Light</button>
+            <button class="theme-option" type="button" data-theme-choice="system">System</button>
+          </div>
+          <div class="setting-row" style="margin-top:8px">
+            <div class="setting-copy"><strong>Accent colours</strong><small>Purple and gold</small></div>
+            <div class="accent-preview" aria-label="Purple and gold accent preview"><span class="purple"></span><span class="gold"></span></div>
+          </div>
+        </section>
+
+        <section class="card settings-section">
+          <div class="settings-section-header">
+            <h2>Daily Reminders</h2>
+            <span class="coming-soon">COMING SOON</span>
+          </div>
+          <div class="settings-grid">
+            <div class="setting-row">
+              <div class="setting-copy"><strong>Daily reminder</strong><small>Desktop notification preference</small></div>
+              <div class="toggle on" aria-label="Enabled preview"><span></span></div>
+            </div>
+            <div class="setting-row">
+              <div class="setting-copy"><strong>Reminder time</strong><small>Local time</small></div>
+              <span class="time-placeholder">9:00 AM</span>
+            </div>
+            <div class="setting-row">
+              <div class="setting-copy"><strong>Open LeetCode action</strong><small>Notification button</small></div>
+              <span class="inline-status">Planned</span>
+            </div>
+            <div class="setting-row">
+              <div class="setting-copy"><strong>Mark checked-in action</strong><small>Notification button</small></div>
+              <span class="inline-status">Planned</span>
+            </div>
+          </div>
+        </section>
+
+        <section class="card settings-section">
+          <div class="settings-section-header">
+            <h2>Data Management</h2>
+            <span class="coming-soon">COMING SOON</span>
+          </div>
+          <div class="settings-grid">
+            <div class="setting-row">
+              <div class="setting-copy"><strong>Local storage</strong><small>Extension data stays in this browser</small></div>
+              <span class="inline-status">Private</span>
+            </div>
+            <div class="setting-row">
+              <div class="setting-copy"><strong>Backup and restore</strong><small>JSON import and export</small></div>
+              <span class="inline-status">Planned</span>
+            </div>
+          </div>
+          <div class="about-row" style="margin-top:8px">
+            <strong>Data privacy</strong>
+            <span>No password, cookie, authentication token or LeetCode account data is collected.</span>
+          </div>
+        </section>
+
+        <section class="card settings-section">
+          <div class="settings-section-header"><h2>About</h2></div>
+          <div class="about-grid">
+            <div class="about-row"><strong>LeetCoin Guardian</strong><span>Personal check-in and coin tracking assistant</span></div>
+            <div class="about-row"><strong>Version</strong><span>1.0.0</span></div>
+            <div class="about-row"><strong>Project</strong><span>Manual tracking with no unattended check-ins</span></div>
+            <div class="about-row"><strong>Privacy</strong><span>All user data remains locally stored</span></div>
+          </div>
+        </section>
+      </div>
+    </main>
+  </div>
+  <script src="page-shell.js"></script>
+</body>
+</html>
